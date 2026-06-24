@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="src/output.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    
+    <title>CR7</title>
+    <style>
+        *{
+            scroll-behavior: smooth;
+        }
+        .hero-bg {
+            background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.4)), url('assets/hero.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .club-card {
+            transition: all 0.4s ease;
+        }
+        .club-card:hover {
+            transform: scale(1.03);
+        }
+        .stat-card {
+            transition: all 0.3s ease;
+        }
+        .stat-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(212, 175, 55, 0.1);
+        }
+        
+    </style>
+</head>
+<body>
+    <!-- header -->
+    <header class="fixed w-full z-50 bg-black/80  border-b border-white/10">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center">
+                    <span class="text-2xl font-heading font-bold text-white animate-bounce">CR7</span>
+                </div>
+                <div class=" lg:block md:block hidden gap-10">
+                    <a class="text-white hover:text-amber-300 px-3 py-2 text-sm font-medium transition" href="#hero">Home</a>
+                    <a class="text-white hover:text-amber-300 px-3 py-2 text-sm font-medium transition" href="#stats">Stats</a>
+                    <a class="text-white hover:text-amber-300 px-3 py-2 text-sm font-medium transition" href="#career">Career</a>
+                    <a class="text-white hover:text-amber-300 px-3 py-2 text-sm font-medium transition" href="#quotes">Quotes</a>
+                    <a class="text-white hover:text-amber-300 px-3 py-2 text-sm font-medium transition" href="#faq">FAQ</a>
+                    <a class="text-white hover:text-amber-300 px-3 py-2 text-sm font-medium transition" href="#contact">Contact</a>
+                </div>
+                <div class="md:hidden">
+                    
+                        <i class="fas fa-bars text-xl text-white hover:text-yellow-400"></i>
+                    
+                </div>
+            </div>
+        </nav>
+    </header>
+    <section id="hero" class="hero-bg h-screen flex items-center justify-center relative">
+       <div class="text-center px-4 max-w-4xl mx-auto">
+            <h1 class="font-heading text-6xl md:text-8xl font-bold text-white mb-4 ">
+                CRISTIANO <span class="text-yellow-400">RONALDO</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-200 mb-8 font-light animate-bounce">
+                The Greatest Of All Time
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                 <a href="#about" class="bg-yellow-400 text-black font-bold py-3 px-8 rounded-full hover:bg-yellow-300 transition  hover:scale-105">
+                    Explore Legacy
+                </a>
+                <a href="#contact" class="border-2 border-white text-white font-bold py-3 px-8 rounded-full hover:bg-white hover:text-black transition  hover:scale-105">
+                    Get In Touch
+                </a>
+            </div>
+            
+       </div>
+    </section>
+    <section id="about">
+        <!-- stat -->
+        <section id="stats" class="bg-[#1b1b1b]">
+            <div class="max-w-7xl mx-auto pt-13 pb-20 px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <p class=" text-sm font-extrabold tracking-widest text-amber-400 uppercase mb-4 ">By The Numbers</p>
+                    <h2 class=" text-4xl md:text-5xl font-bold text-white  mb-8">Legendary Stats</h2>
+                    <div class="w-24 pt-3 h-1 bg-yellow-400 mx-auto"></div>
+                </div>
+
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                    <div class="stat-card bg-black p-8 rounded-2xl border border-white/5 text-center scroll-reveal visible">
+                        <p class="font-bold text-5xl text-[gold] animate-bounce mb-2">970+</p>
+                        <p class="text-gray-400 text-sm uppercase tracking-wider">Career Goals</p>
+                    </div>
+                    <div class="stat-card bg-black p-8 rounded-2xl border border-white/5 text-center scroll-reveal visible">
+                        <p class="font-bold text-5xl text-[gold] animate-bounce mb-2">5</p>
+                        <p class="text-gray-400 text-sm uppercase tracking-wider">Ballon d'Or</p>
+                    </div>
+                    <div class="stat-card bg-black p-8 rounded-2xl border border-white/5 text-center scroll-reveal visible">
+                        <p class="font-bold text-5xl text-[gold] animate-bounce mb-2">5</p>
+                        <p class="text-gray-400 text-sm uppercase tracking-wider">Champions League</p>
+                    </div>
+                    <div class="stat-card bg-black p-8 rounded-2xl border border-white/5 text-center scroll-reveal visible">
+                        <p class="font-bold text-5xl text-[gold] animate-bounce mb-2">1</p>
+                        <p class="text-gray-400 text-sm uppercase tracking-wider">Euro 2016</p>
+                    </div>
+                    <div class="stat-card bg-black p-8 rounded-2xl border border-white/5 text-center scroll-reveal visible">
+                        <p class="font-bold text-5xl text-[gold] animate-bounce mb-2">1,300+</p>
+                        <p class="text-gray-400 text-sm uppercase tracking-wider">Career Appearances</p>
+                    </div>
+                    <div class="stat-card bg-black p-8 rounded-2xl border border-white/5 text-center scroll-reveal visible">
+                        <p class="font-bold text-5xl text-[gold] animate-bounce mb-2">140</p>
+                        <p class="text-gray-400 text-sm uppercase tracking-wider">UCL Goals (Record)</p>
+                    </div>
+                    <div class="stat-card bg-black p-8 rounded-2xl border border-white/5 text-center scroll-reveal visible">
+                        <p class="font-bold text-5xl text-[gold] animate-bounce mb-2">140+</p>
+                        <p class="text-gray-400 text-sm uppercase tracking-wider">Int'l Goals (Record)</p>
+                    </div>
+                    <div class="stat-card bg-black p-8 rounded-2xl border border-white/5 text-center  visible">
+                        <p class="font-bold text-5xl text-[gold] animate-bounce mb-2">39</p>
+                        <p class="text-gray-400 text-sm uppercase tracking-wider">Major Trophies</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+          <!-- career -->
+        <section id="career" class="bg-[#0a0a0a] py-24 relative">
+                <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center mb-16 scroll-reveal visible">
+                    <p class="text-amber-400 text-sm font-bold tracking-widest uppercase mb-4">Journey</p>
+                    <h2 class="text-white text-5xl md:text-7xl">CLUB CAREER</h2>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Sporting CP -->
+                    <div class="club-card bg-[#1b1b1b] rounded-2xl overflow-hidden border border-white/5 scroll-reveal visible">
+                        <div class="h-48 overflow-hidden">
+                            <img src="assets/sportin.jpg" alt="Ronaldo Real Madrid" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex items-center justify-between mb-3">
+                                <h3 class="text-white text-2xl">SPORTING CP</h3>
+                                <span class="text-xs bg-[#D4AF37] text-amber-200 px-3 py-1 rounded-full">2002-2003</span>
+                            </div>
+                            <p class="text-gray-400 text-sm mb-4">The beginning of a legend. Ronaldo's professional debut and first goals that caught the eye of Sir Alex Ferguson.</p>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-[gold] font-bold">5 Goals</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Manchester United -->
+                    <div class="club-card bg-[#1b1b1b] rounded-2xl overflow-hidden border border-white/5 scroll-reveal visible">
+                        <div class="h-48 overflow-hidden">
+                            <img src="assets/man.jpg" alt="Ronaldo Real Madrid Black Kit" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex items-center justify-between mb-3">
+                                <h3 class=" text-white text-2xl">MAN UNITED</h3>
+                                <span class="text-xs bg-[#D4AF37] text-amber-200 px-3 py-1 rounded-full">2003-2009, 2021-2022</span>
+                            </div>
+                            <p class="text-gray-400 text-sm mb-4">Transformed from a tricky winger to a global superstar. Won his first Ballon d'Or and three Premier League titles.</p>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-amber-400 font-bold">145 Goals</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Real Madrid -->
+                    <div class="club-card bg-[#1b1b1b] rounded-2xl overflow-hidden border border-white/5 scroll-reveal visible">
+                        <div class="h-48 overflow-hidden">
+                            <img src="assets/real.jpg" alt="Ronaldo Real Madrid White Kit" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex items-center justify-between mb-3">
+                                <h3 class=" text-white text-2xl">REAL MADRID</h3>
+                                <span class="text-xs bg-[#D4AF37] text-amber-200 px-3 py-1 rounded-full">2009-2018</span>
+                            </div>
+                            <p class="text-gray-400 text-sm mb-4">The golden era. Became the club's all-time top scorer with 4 Champions League titles in 5 years.</p>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-amber-400 font-bold">450 Goals</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Juventus -->
+                    <div class="club-card bg-[#1b1b1b] rounded-2xl overflow-hidden border border-white/5 scroll-reveal visible">
+                        <div class="h-48 overflow-hidden">
+                            <img src="assets/juve.jpg" alt="Ronaldo Portugal" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex items-center justify-between mb-3">
+                                <h3 class="text-white text-2xl">JUVENTUS</h3>
+                                <span class="text-xs bg-[#D4AF37] text-amber-200 px-3 py-1 rounded-full">2018-2021</span>
+                            </div>
+                            <p class="text-gray-400 text-sm mb-4">Conquered Italy with consecutive league titles while continuing to break scoring records.</p>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-[gold] font-bold">101 Goals</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Al Nassr -->
+                <div class="mt-8 bg-linear-to-r from-yellow-900/20 to-[#1a1a1a] rounded-2xl p-8 border border-yellow-500/20 scroll-reveal visible">
+                    <div class="flex flex-col md:flex-row items-center gap-8">
+                        <img src="assets/al.jpg" alt="Ronaldo Al Nassr" class="w-full md:w-64 h-48 object-cover rounded-xl">
+                        <div class="flex-1">
+                            <div class="flex items-center gap-4 mb-4">
+                                <h3 class=" text-4xl text-[gold]">AL NASSR</h3>
+                                <span class="text-xs bg-amber-300  px-3 py-1 rounded-full font-bold">CURRENT</span>
+                                <span class="text-xs bg-white/10 text-white px-3 py-1 rounded-full">2023 - Present</span>
+                            </div>
+                            <p class="text-gray-300 text-lg mb-4">Continuing to dominate in the Saudi Pro League. Proving that age is just a number with spectacular performances and record-breaking goals.</p>
+                            <div class="flex gap-8">
+                                <div>
+                                    <p class=" text-3xl text-amber-300">80+</p>
+                                    <p class="text-xs text-gray-500 uppercase">Goals</p>
+                                </div>
+                                <div>
+                                    <p class=" text-3xl text-amber-300">90+</p>
+                                    <p class="text-xs text-gray-500 uppercase">Appearances</p>
+                                </div>
+                                <div>
+                                    <p class=" text-3xl text-amber-300">1</p>
+                                    <p class="text-xs text-gray-500 uppercase">Arab Club Champions Cup</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+       
+    <!-- Quotes Section -->
+    <section id="quotes" class="py-24 bg-[#121212] relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-full opacity-5">
+           
+        </div>
+
+        <div class="max-w-5xl mx-auto px-6 relative z-10">
+            <div class="text-center mb-16 scroll-reveal visible">
+                <p class="text-amber-300 text-sm font-bold tracking-widest uppercase mb-4">Mindset</p>
+                <h2 class="text-white text-5xl md:text-7xl">THE CR7 MINDSET</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-[#1b1b1b] p-8 rounded-2xl border border-white/5 relative scroll-reveal visible">
+                    <p class="text-xl md:text-2xl font-light text-white italic mt-8 mb-6 leading-relaxed">
+                        Your love makes me strong, your hate makes me unstoppable.
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full   bg-[#483e14] flex items-center justify-center">
+                            <span class="font-bebas text-xl text-amber-300">CR7</span>
+                        </div>
+                        <div>
+                            <p class="font-bold text-white">Cristiano Ronaldo</p>
+                            <p class="text-sm text-gray-500">On motivation</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-[#1b1b1b] p-8 rounded-2xl border border-white/5 relative scroll-reveal visible">
+                    <p class="text-xl md:text-2xl font-light text-white italic mt-8 mb-6 leading-relaxed">
+                        I don't follow records, records follow me.
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full   bg-[#483e14] flex items-center justify-center">
+                            <span class="font-bebas text-xl text-amber-300">CR7</span>
+                        </div>
+                        <div>
+                            <p class="font-bold text-white">Cristiano Ronaldo</p>
+                            <p class="text-sm text-gray-500">On breaking records</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-[#1b1b1b] p-8 rounded-2xl border border-white/5 relative scroll-reveal visible">
+                    <p class="text-xl md:text-2xl font-light text-white italic mt-8 mb-6 leading-relaxed">
+                        Dream. Believe. Achieve. There is no secret to success. It is the result of preparation, hard work, and learning from failure.
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full   bg-[#483e14] flex items-center justify-center">
+                            <span class="font-bebas text-xl text-amber-300">CR7</span>
+                        </div>
+                        <div>
+                            <p class="font-bold text-white">Cristiano Ronaldo</p>
+                            <p class="text-sm text-gray-500">On success</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-[#1b1b1b] p-8 rounded-2xl border border-white/5 relative scroll-reveal visible">
+                    <p class="text-xl md:text-2xl font-light text-white italic mt-8 mb-6 leading-relaxed">
+                        I'm not a perfectionist, but I like to feel that things are done well. More important than that, I feel an endless need to learn, to improve, to evolve.
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full   bg-[#483e14] flex items-center justify-center">
+                            <span class="font-bebas text-xl text-amber-300">CR7</span>
+                        </div>
+                        <div>
+                            <p class="font-bold text-white">Cristiano Ronaldo</p>
+                            <p class="text-sm text-gray-500">On self-improvement</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+         <!--faq  -->
+    <!-- FAQ Section -->
+    <section id="faq" class="py-20 bg-[#1b1b1b] text-white">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-4xl md:text-5xl font-bold mb-4">FREQUENTLY ASKED</h2>
+                <div class="w-24 h-1 bg-yellow-400 mx-auto"></div>
+            </div>
+            
+            <div class="space-y-4">
+                <!-- FAQ Item 1 -->
+                <div class="border border-gray-700 rounded-lg overflow-hidden">
+                    <button class=" w-full px-6 py-4 text-left flex justify-between items-center bg-[#121212] hover:bg-black transition">
+                        <span class="font-semibold text-lg">Which clubs has Cristiano Ronaldo played for?</span>
+                        <i class="fas fa-chevron-down faq-icon text-yellow-400"></i>
+                    </button>
+                    <div>
+                        <div class="px-6 py-4 text-gray-300">
+                            Ronaldo has played for Sporting CP, Manchester United (two spells), Real Madrid, Juventus, and Al-Nassr. He achieved legendary status at Real Madrid, becoming their all-time top scorer.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="border border-gray-700 rounded-lg overflow-hidden">
+                    <button class=" w-full px-6 py-4 text-left flex justify-between items-center bg-[#121212] hover:bg-black transition">
+                        <span class="font-semibold text-lg">How many Ballon d'Or awards has he won?</span>
+                        <i class="fas fa-chevron-down faq-icon text-yellow-400"></i>
+                    </button>
+                    <div>
+                        <div class="px-6 py-4 text-gray-300">
+                            Cristiano Ronaldo has won the Ballon d'Or 5 times (2008, 2013, 2014, 2016, 2017). He is second only to Lionel Messi in total wins.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="border border-gray-700 rounded-lg overflow-hidden">
+                    <button class="w-full px-6 py-4 text-left flex justify-between items-center bg-[#121212] hover:bg-black transition">
+                        <span class="font-semibold text-lg">What is his current club?</span>
+                        <i class="fas fa-chevron-down faq-icon text-yellow-400"></i>
+                    </button>
+                    <div>
+                        <div class="px-6 py-4 text-gray-300">
+                            As of 2026, Cristiano Ronaldo plays for Al-Nassr FC in the Saudi Pro League, where he continues to break records and inspire millions of fans worldwide.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="border border-gray-700 rounded-lg overflow-hidden">
+                    <button class="w-full px-6 py-4 text-left flex justify-between items-center bg-[#121212] hover:bg-black  transition">
+                        <span class="font-semibold text-lg">What is his famous celebration?</span>
+                        <i class="fas fa-chevron-down faq-icon text-yellow-400"></i>
+                    </button>
+                    <div>
+                        <div class="px-6 py-4 text-gray-300">
+                            His iconic "Siu" celebration involves running towards the corner flag, leaping into the air, turning his back to the goal, and spreading his arms wide while shouting "Siu!" — a celebration loved by millions globally.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+         <!-- contacts -->
+    <section id="contact">
+        <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-4xl md:text-5xl font-bold text-gray-900 mb-4">GET IN TOUCH</h2>
+                <div class="w-24 h-1 bg-yellow-400 mx-auto mb-4"></div>
+                <p class="text-gray-600">Have a message for the GOAT? Drop it here.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="space-y-8">
+                    <div class="flex items-start space-x-4">
+                        <div class="bg-yellow-400 p-3 rounded-full text-black">
+                            <i class="fas fa-map-marker-alt text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg text-gray-900">Location</h4>
+                            <p class="text-gray-600">Riyadh, Saudi Arabia</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start space-x-4">
+                        <div class="bg-yellow-400 p-3 rounded-full text-black">
+                            <i class="fas fa-envelope text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg text-gray-900">Email</h4>
+                            <p class="text-gray-600">contact@cr7.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start space-x-4">
+                        <div class="bg-yellow-400 p-3 rounded-full text-black">
+                            <i class="fas fa-share-alt text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg text-gray-900">Social Media</h4>
+                            <div class="flex space-x-4 mt-2">
+                                <a href="#" class="text-gray-600 hover:text-black text-2xl transition"><i class="fab fa-instagram"></i></a>
+                                <a href="#" class="text-gray-600 hover:text-black text-2xl transition"><i class="fab fa-twitter"></i></a>
+                                <a href="#" class="text-gray-600 hover:text-black text-2xl transition"><i class="fab fa-facebook"></i></a>
+                                <a href="#" class="text-gray-600 hover:text-black text-2xl transition"><i class="fab fa-youtube"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="space-y-6 bg-gray-50 p-8 rounded-lg shadow-lg">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Your Name</label>
+                        <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-yellow-400 focus:border-transparent outline-none transition" placeholder="John Doe">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Email Address</label>
+                        <input type="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-yellow-400 focus:border-transparent outline-none transition" placeholder="john@example.com">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+                        <textarea rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-yellow-400 focus:border-transparent outline-none transition" placeholder="Your message..."></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-black text-white font-bold py-3 px-6 rounded-lg hover:bg-gray-800 transition transform hover:scale-[1.02]">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+    </section>
+    <!-- Footer -->
+    <footer class="bg-[#1b1b1b] border-t border-white/10 py-16">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-12 mb-12">
+                <div>
+                    <h3 class="font-bebas text-4xl text-[gold] mb-4">CR7</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">
+                        Cristiano Ronaldo dos Santos Aveiro. The greatest of all time. A living legend who continues to inspire millions around the world.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4 text-white">Quick Links</h4>
+                    <ul class="space-y-2 text-sm text-gray-500">
+                        <li><a href="#hero" class="hover:text-amber-400 transition-colors">Home</a></li>
+                        <li><a href="#stats" class="hover:text-amber-400 transition-colors">Statistics</a></li>
+                        <li><a href="#career" class="hover:text-amber-400 transition-colors">Career</a></li>
+                        <li><a href="#faq" class="hover:text-amber-400 transition-colors">FAQ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4 text-white">Social</h4>
+                    <div class="flex gap-4">
+                        <a href="" class="w-10 h-10 rounded-full text-white bg-white/5 flex items-center justify-center hover:text-amber-400 transition-all">
+                           <i class="fa-brands fa-instagram animate-bounce"></i>
+                        </a>
+                        <a href="" class="w-10 h-10 rounded-full text-white bg-white/5 flex items-center justify-center  hover:text-amber-400 transition-all">
+                           <i class="fa-brands fa-twitter animate-bounce"></i>
+                        </a>
+                        <a href="" class="w-10 h-10 rounded-full text-white bg-white/5 flex items-center justify-center  hover:text-amber-400 transition-all">
+                           <i class="fa-brands fa-facebook animate-bounce"></i>
+                        </a>
+                        <a href="" class="w-10 h-10 rounded-full text-white bg-white/5 flex items-center justify-center  hover:text-amber-400 transition-all">
+                           <i class="fa-brands fa-youtube animate-bounce"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-gray-600 text-sm"> CR7 Fan Page. Not affiliated with Cristiano Ronaldo.</p>
+                <p class="font-bold text-2xl animate-pulse text-amber-400">SIUUUU!</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
